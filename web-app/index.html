@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATGS | Automated Test Generation System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Fira+Code&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">ANTIGRAVITY ATGS</div>
+        <div class="status-badge" style="font-size: 0.7rem; color: var(--accent-primary); border: 1px solid var(--accent-primary); padding: 4px 8px; border-radius: 20px;">v1.0.0 ENGINE STATUS: READY</div>
+    </header>
+
+    <main>
+        <div class="editor-container">
+            <div class="panel-header">
+                <span class="panel-title">Source Input (TS/JS)</span>
+                <button class="btn-generate" id="generate-btn">GENERATE TESTS</button>
+            </div>
+            <textarea id="source-input" placeholder="// Paste your code here...
+function add(a, b) {
+    return a + b;
+}"></textarea>
+        </div>
+
+        <div class="output-container">
+            <div class="panel-header">
+                <span class="panel-title">Generated Jest Suite</span>
+                <span id="copy-btn" style="font-size: 0.7rem; cursor: pointer; color: var(--text-dim);">COPY CODE</span>
+            </div>
+            <pre><code id="output-code">// Tests will appear here after generation...</code></pre>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
